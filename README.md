@@ -52,6 +52,7 @@ AcademicPlanner ถูกออกแบบเพื่อช่วยให้�
 ## Development Workflow
 
 UI / Feature Design
+https://www.figma.com/proto/ZcfrUTMAO47vCKpMa4Tnv9/StudySync--Academic-Life-Planner
         │
         ▼
 React Native + Expo
